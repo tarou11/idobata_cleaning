@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IDOBATA Laundry｜帯広市東7条南のドーナツカフェ併設コインランドリー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213d;--gold:#b08d57;--ivory:#faf8f4;--ink:#222a3a;--mute:#6a7183;--line:#e6e0d4;
+--serif:"Noto Serif JP","Yu Mincho",serif;--sans:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere;line-break:strict;overflow-x:hidden}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.6;color:var(--navy)}
+h2{font-size:1.65rem;text-align:center;letter-spacing:.08em;margin-bottom:48px}
+h2::after{content:"";display:block;width:36px;height:2px;background:var(--gold);margin:16px auto 0}
+.en{display:block;font-family:var(--serif);font-size:.78rem;letter-spacing:.3em;color:var(--gold);margin-bottom:6px}
+section{padding:88px 0}
+.soft{background:var(--ivory)}
+.fv{position:relative;display:flex;align-items:center;min-height:max(560px,min(50vw,720px));background-color:transparent;background-image:url("images/fv.jpg");background-size:cover;background-position:center;background-repeat:no-repeat}
+
+.fv .in{position:relative;z-index:1;width:100%;padding:72px 4% 72px 2%;display:flex;align-items:flex-start;gap:clamp(24px,4vw,72px)}
+.fv .vt{writing-mode:vertical-rl;color:#111;position:relative;top:-40px}
+.fv h1{font-family:var(--serif);font-weight:400;font-size:clamp(26px,min(3.9vw,6vh),58px);line-height:1.9;letter-spacing:.12em;color:#111;white-space:nowrap;max-width:100%}
+.fv h1 span{display:block}
+.fv .label{position:relative;top:0;writing-mode:vertical-rl;font-family:var(--serif);font-size:clamp(.8rem,1vw,.95rem);line-height:2;letter-spacing:.12em;color:#111;white-space:nowrap;margin-left:2%}
+.fv .txt{margin-left:auto;align-self:flex-end;width:min(380px,40vw);text-align:right}
+.fv .intro{position:relative;top:0;font-size:clamp(.95rem,1.25vw,1.1rem);line-height:2;color:#111;margin-bottom:44px}
+.fv .txt .btn{position:relative;top:0;margin-bottom:0}
+.fv .intro span{display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#1f2428;color:#fff;text-decoration:none;font-family:var(--serif);letter-spacing:.14em;width:254px;max-width:100%;height:61px;border:1px solid #1f2428;transition:.25s}
+.btn:hover{background:#fff;color:#1f2428}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--gold);height:auto;padding:14px 36px;width:auto}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.fv .txt .btn{margin-left:auto}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.row{display:grid;gap:40px;align-items:center;grid-template-columns:1fr}
+@media(min-width:780px){.row{grid-template-columns:1fr 1fr;gap:56px}.row.rev .pic{order:2}}
+.pic{border:1px solid var(--line);background:var(--ivory);min-width:0}
+.pic img{display:block;width:100%;height:auto}
+.box{background:#fff;border:1px solid var(--line);padding:32px 28px}
+.box ul{padding-left:1.2em;margin:10px 0}
+.box li{margin-bottom:4px}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.85rem;letter-spacing:.2em;padding:2px 16px;margin-bottom:12px}
+.note{font-size:.88rem;color:var(--mute);margin-top:14px}
+.price{width:100%;max-width:720px;margin:0 auto;border-collapse:collapse;background:#fff}
+.price th,.price td{border-bottom:1px solid var(--line);padding:14px 12px;text-align:left;font-size:.95rem}
+.price th{font-family:var(--serif);color:var(--navy);font-weight:500;width:40%}
+.voices{display:grid;gap:24px;max-width:720px;margin:0 auto}
+.v{border:1px solid var(--line);padding:24px 26px;background:#fff}
+.stars{color:var(--gold);letter-spacing:.15em;margin-bottom:6px}
+dl.info{max-width:720px;margin:0 auto 36px;border-top:1px solid var(--line)}
+dl.info div{display:grid;grid-template-columns:8em 1fr;gap:12px;padding:16px 4px;border-bottom:1px solid var(--line)}
+dl.info dt{font-family:var(--serif);color:var(--navy)}
+dl.info dd{min-width:0}
+dl.info a{color:var(--navy);overflow-wrap:anywhere}
+.map{max-width:720px;margin:0 auto;border:1px solid var(--line)}
+.map iframe{display:block;width:100%;height:380px;border:0}
+.maplink{text-align:center;margin-top:24px}
+.final{background:var(--navy);color:#fff;text-align:center;padding:80px 0}
+.final .lead{font-family:var(--serif);font-size:1.4rem;letter-spacing:.1em;margin-bottom:28px;color:#fff}
+.final .btn{background:#fff;color:var(--navy);border-color:#fff}
+.final .btn:hover{background:transparent;color:#fff}
+.final .sub{margin-top:0;font-size:.95rem}
+.final .sub a{color:#fff;margin:0 10px}
+footer{background:#0d1730;color:#aab3c8;text-align:center;font-size:.8rem;padding:20px;letter-spacing:.08em}
+@media(max-width:700px){.fv .in{flex-direction:column;gap:32px;padding:56px 24px}.fv h1{font-size:30px}.fv .label{writing-mode:horizontal-tb;margin-left:0}.fv .txt{width:auto;text-align:left;align-self:stretch}.fv .txt .btn{margin-left:0}}
+@media(max-width:520px){section{padding:64px 0}dl.info div{grid-template-columns:1fr;gap:2px}.box{padding:28px 20px}.price th{width:auto}}
+
+
+.fv .in{z-index:1}
+.fv h1,.fv .vt,.fv .label{color:#111!important;text-shadow:0 0 14px rgba(255,255,255,.9)}
+.fv .txt{margin-left:0;align-self:flex-start;margin-top:40px;width:min(340px,34vw);background:none;padding:0;box-shadow:none}
+.fv .intro{color:#111!important;text-shadow:0 0 12px rgba(255,255,255,.9);font-size:clamp(.95rem,1.15vw,1.05rem);margin-bottom:24px}
+.fv .txt .btn{margin-left:0;background:#14213d;color:#fff;border-color:#14213d;width:100%}
+.fv .txt .btn:hover{background:#fff;color:#14213d}
+@media(max-width:700px){.fv .txt{width:auto;margin-top:0;align-self:stretch}}
+</style>
+</head>
+<body>
+<main>
+<div class="fv"><div class="in">
+  <span class="label">IDOBATA Laundry<br>帯広市東7条南</span>
+  <div class="vt">
+    <h1><span>洗濯の時間を、</span><span>楽しみに変える。</span></h1>
+  </div>
+  <div class="txt">
+    <p class="intro"><span>ドーナツカフェ併設のコインランドリー。</span><span>洗濯の待ち時間を、ゆっくり過ごせます。</span></p>
+    <a class="btn" href="#access">店舗情報を見る</a>
+  </div>
+</div></div>
+
+<section><div class="wrap">  <div class="row">
+    <div class="pic"><img src="images/01.jpg" alt="店内のイメージ" loading="lazy"></div>
+    <div>
+      <p class="en">COMMUNITY</p>
+      <h2 style="text-align:left;margin-bottom:24px">井戸端会議が生まれる空間</h2>
+      <p>円卓のある店内で、ゆっくり過ごすこともできます。高性能のランドリーマシンに洗濯を任せて、別のことを済ませることもできます。</p>
+    </div>
+  </div></div></section>
+
+<section class="soft"><div class="wrap">  <div class="row rev">
+    <div class="pic"><img src="images/02.jpg" alt="ドーナツのイメージ" loading="lazy"></div>
+    <div>
+      <p class="en">DONUT</p>
+      <h2 style="text-align:left;margin-bottom:24px">十勝ドーナツ専門店「もくもく堂」</h2>
+      <p>隣接する「もくもく堂」では、ふわふわのドーナツとドリンクをお楽しみいただけます。洗濯待ちのお時間に、ぜひお立ち寄りください。</p>
+    </div>
+  </div></div></section>
+
+<section><div class="wrap">
+  <h2><span class="en">FEATURES</span>IDOBATA Laundryの特長</h2>
+  <div class="row" style="margin-bottom:56px"><div class="pic"><img src="images/03.jpg" alt="洗剤のイメージ" loading="lazy"></div><div><span class="no">01</span><h3>衣類にも環境にもやさしい洗剤</h3><p>洗剤は「peu」と「SOMALI」の2種類から、お好みで選べます。植物由来の成分を使い、衣類や肌、環境にもやさしい洗剤です。</p></div></div>
+  <div class="row rev" style="margin-bottom:56px"><div class="pic"><img src="images/04.jpg" alt="乾燥機のイメージ" loading="lazy"></div><div><span class="no">02</span><h3>加熱と短時間の乾燥</h3><p>50〜70℃で短時間乾燥するため、雑菌の繁殖を抑えます。風をふくませながら乾燥させるので、羽毛布団もふんわり仕上がります。</p></div></div>
+  <div class="row" style="margin-bottom:56px"><div class="pic"><img src="images/05.jpg" alt="コースを選べる洗濯のイメージ" loading="lazy"></div><div><span class="no">03</span><h3>コースを選べる洗濯</h3><p>洗剤や洗い方を、お好みやお洗濯物に合わせて選べます。大きなサイズの洗濯乾燥機もあり、布団などもお洗濯いただけます。</p></div></div>
+</div></section>
+
+<section class="soft"><div class="wrap">  <h2><span class="en">PROPOSAL</span>有ればいいなと思うサービス</h2>
+  <div class="box" style="max-width:760px;margin:0 auto">
+    <span class="badge">ご提案</span>
+    <h3>忘れ物・洗濯用品の受け取りロッカー</h3>
+    <p>洗濯用品や忘れ物の受け渡しに利用できる専用ロッカーを設置するサービスのご提案です。スタッフの対応時間外でも必要なものを受け取れるようにし、利用者の利便性を高めます。</p>
+    <p class="note">※このセクションは企業へのご提案です。現在のサービスではありません。</p>
+  </div></div></section>
+
+<section><div class="wrap">  <h2><span class="en">VOICE</span>お客様の声</h2>
+  <div class="voices">
+    <div class="v"><div class="stars" aria-label="5段階中4">★★★★☆</div><p>清潔です。駐車スペースもそこそこ以上にあり、隣接するお店で軽い飲食(手作りドーナツなどの甘味とソフトドリンク)を購入できます。</p></div>
+    <div class="v"><div class="stars" aria-label="5段階中4">★★★★☆</div><p>店内は北欧風デザインで、綺麗でおしゃれです。店舗名もかわいいです。</p></div>
+    <div class="v"><div class="stars" aria-label="5段階中5">★★★★★</div><p>カフェのようなおしゃれなコインランドリーです。店内にくつろいで待ち時間を過ごせるスペースがあり、リピートします。</p></div>
+    <div class="v"><div class="stars" aria-label="5段階中5">★★★★★</div><p>洗い物が少なければ、乾燥機に入れ替えて全てが終わるまで待っても苦になりません。貴重なランドリーですよ。</p></div>
+  </div></div></section>
+
+<section class="soft" id="access"><div class="wrap">  <h2><span class="en">ACCESS</span>店舗情報</h2>
+  <dl class="info">
+    <div><dt>店名</dt><dd>IDOBATA Laundry</dd></div>
+    <div><dt>運営</dt><dd>株式会社ミライズグループ</dd></div>
+    <div><dt>住所</dt><dd>〒080-0807 北海道帯広市東7条南11丁目1-4</dd></div>
+    <div><dt>電話番号</dt><dd><a href="tel:0120237180">0120-237-180</a></dd></div>
+    <div><dt>定休日</dt><dd>年中無休</dd></div>
+    <div><dt>駐車場</dt><dd>あり</dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/idobata_laundry/" target="_blank" rel="noopener">@idobata_laundry</a></dd></div>
+    <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/people/Idobata-Laundry/100069446131360/" target="_blank" rel="noopener">IDOBATA Laundry</a></dd></div>
+    <div><dt>HP</dt><dd><a href="https://miraizu-japan.com/post_business/idobata_laundry/" target="_blank" rel="noopener">https://miraizu-japan.com/post_business/idobata_laundry/</a></dd></div>
+  </dl>
+  <div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2921.749816733008!2d143.21389727564926!3d42.92031709952307!2m3!1f0!2f0!3f0!3m2!1m2!1s0x5f7399bfc74aaaff%3A0x2b1a94b4ad3ae576!2sIDOBATA%20Laundry!5e0!3m2!1sja!2sjp!4v1796951825130!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="IDOBATA Laundryの地図"></iframe></div>
+  <p class="maplink"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=IDOBATA+Laundry" target="_blank" rel="noopener">Googleマップで開く</a></p></div></section>
+
+<div class="final"><div class="wrap">
+  <p class="lead">洗濯の時間を、楽しみに。</p>
+  <a class="btn" href="tel:0120237180">0120-237-180 に電話する</a>
+</div></div>
+</main>
+<footer>© 株式会社ミライズグループ IDOBATA Laundry</footer>
+</body>
+</html>
